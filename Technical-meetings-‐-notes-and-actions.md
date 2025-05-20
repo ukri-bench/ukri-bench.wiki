@@ -18,14 +18,17 @@ Lead:
 
 
 # Tuesday 20 May 2025
-Lead: [@garth-wells](https://github.com/garth-wells_
+Lead: [@garth-wells](https://github.com/garth-wells)
 
 ## Meeting topics
-- Common (template) structure and README for benchmarks, see WIP https://github.com/ukri-bench/benchmark-dolfinx
-- GPU test runners
+- Common (template) structure and `README` for benchmarks, see WIP https://github.com/ukri-bench/benchmark-dolfinx
+- Access to GPU test runners
 
 ## Notes
+- For benchmarks where the benchmark code formats the output, use any machine readable format (CSV, JSON, YAML, etc) 
+- Move meeting in week on HPC Days (Durham) to in person on Thursday 5 June.
 
 ## Actions
-- [ ] abc
-
+- [ ] Develop `benchmark-dolfinx` for review and as model, including `README` structure and code/Spack file layout
+- [ ] Contact cloud partner regarding GPU test runners
+- [ ] Get costs for GitHub hosted GPU runners
