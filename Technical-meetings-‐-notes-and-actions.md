@@ -33,3 +33,4 @@ Lead: [@garth-wells](https://github.com/garth-wells)
 - [ ] Contact cloud partner regarding GPU test runners
 - [ ] Get costs for GitHub hosted GPU runners
 - [x] Move meeting time to 11:00
+- [ ] Email slides from Andreas Herten workshop attendees ([@chrisrichardson](https://github.com/chrisrichardson))
