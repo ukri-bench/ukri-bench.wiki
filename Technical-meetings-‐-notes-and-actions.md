@@ -32,4 +32,4 @@ Lead: [@garth-wells](https://github.com/garth-wells)
 - [ ] Develop `benchmark-dolfinx` for review and as model, including `README` structure and code/Spack file layout (@chrisrichardson)
 - [ ] Contact cloud partner regarding GPU test runners
 - [ ] Get costs for GitHub hosted GPU runners
-- [ ] Move meeting time to 11:00
+- [x] Move meeting time to 11:00
