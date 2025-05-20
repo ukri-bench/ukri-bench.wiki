@@ -29,6 +29,7 @@ Lead: [@garth-wells](https://github.com/garth-wells)
 - Move meeting in week on HPC Days (Durham) to in person on Thursday 5 June.
 
 ## Actions
-- [ ] Develop `benchmark-dolfinx` for review and as model, including `README` structure and code/Spack file layout
+- [ ] Develop `benchmark-dolfinx` for review and as model, including `README` structure and code/Spack file layout (@chrisrichardson)
 - [ ] Contact cloud partner regarding GPU test runners
 - [ ] Get costs for GitHub hosted GPU runners
+- [ ] Move meeting time to 11:00
