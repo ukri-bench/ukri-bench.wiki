@@ -17,3 +17,5 @@
    https://ccp-dcm.github.io/
 1. Arts, Humanities, and Culture Research Collaborative Computational Project (CCP-AHC), Town Hall meeting, Durham, 22 May 2025, 
    https://www.ccpahc.ac.uk/
+1. Platform for Advanced Scientific Computing (PASC) Conference, Minisymposium on Empowering Interdisciplinary Collaboration through Reproducible Benchmarking, Brugg, Switzerland, 17 June 2025,
+   https://pasc25.pasc-conference.org/presentation/?id=msa177&sess=sess119
