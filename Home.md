@@ -19,3 +19,4 @@
    https://www.ccpahc.ac.uk/
 1. Platform for Advanced Scientific Computing (PASC) Conference, Minisymposium on Empowering Interdisciplinary Collaboration through Reproducible Benchmarking, Brugg, Switzerland, 17 June 2025,
    https://pasc25.pasc-conference.org/presentation/?id=msa177&sess=sess119
+1. HPC Days 2025, Durham, 2-7 June 2025, https://durham.readthedocs.io/en/latest/hpcdays/index.html.
