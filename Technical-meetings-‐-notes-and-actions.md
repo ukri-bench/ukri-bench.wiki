@@ -1,7 +1,20 @@
+# Tuesday 1 July 2025
+Lead:
+
+## Meeting topics
+
+## Notes
+
+## Actions
+
 # Tuesday 17 June 2025
 Lead: Mark Wilkinson
 
 ## Meeting topics
+
+- Review structure and `README` for https://github.com/ukri-bench/benchmark-dolfinx
+- Possible GPU CI support on Cosma
+- Propose topics for future meetings
 
 ## Notes
 
@@ -24,7 +37,7 @@ Lead: [@garth-wells](https://github.com/garth-wells)
 
 ## Actions
 - [ ] Develop `benchmark-dolfinx` for review and as model, including `README` structure and code/Spack file layout (@chrisrichardson)
-- [ ] Contact cloud partner regarding GPU test runners
+- [x] Contact cloud partner regarding GPU test runners
 - [ ] Get costs for GitHub hosted GPU runners
 - [x] Move meeting time to 11:00
 - [ ] Email slides from Andreas Herten workshop attendees ([@chrisrichardson](https://github.com/chrisrichardson))
