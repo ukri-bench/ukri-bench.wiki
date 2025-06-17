@@ -14,7 +14,13 @@ Lead: Mark Wilkinson
 
 - Review structure and `README` for https://github.com/ukri-bench/benchmark-dolfinx
 - Possible GPU CI support on Cosma
-- Propose topics for future meetings
+- Suggestions of topics for future meetings
+
+### Previous actions
+
+- Github Actions hosted GPU runner cost: USD0.07 per minute (Nvidia T4). 
+  For reference, same CPU but without GPU is USD0.01 per minute. 
+  Other service appear much cheaper, e.g. https://runs-on.com/runners/gpu/.
 
 ## Notes
 
@@ -38,6 +44,6 @@ Lead: [@garth-wells](https://github.com/garth-wells)
 ## Actions
 - [ ] Develop `benchmark-dolfinx` for review and as model, including `README` structure and code/Spack file layout (@chrisrichardson)
 - [x] Contact cloud partner regarding GPU test runners
-- [ ] Get costs for GitHub hosted GPU runners
+- [x] Get costs for GitHub hosted GPU runners
 - [x] Move meeting time to 11:00
 - [ ] Email slides from Andreas Herten workshop attendees ([@chrisrichardson](https://github.com/chrisrichardson))
