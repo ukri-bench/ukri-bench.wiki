@@ -1,4 +1,4 @@
-# Tuesday 17 July 2025
+# Tuesday 17 June 2025
 Lead:
 
 ## Meeting topics
@@ -7,15 +7,9 @@ Lead:
 
 ## Actions
 
-# Tuesday 3 July 2025
-Lead:
+# Tuesday 3 June 2025
 
-## Meeting topics
-
-## Notes
-
-## Actions
-
+Cancelled: Durham HPC Days
 
 # Tuesday 20 May 2025
 Lead: [@garth-wells](https://github.com/garth-wells)
