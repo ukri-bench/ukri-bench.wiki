@@ -46,4 +46,19 @@ Lead: [@garth-wells](https://github.com/garth-wells)
 - [x] Contact cloud partner regarding GPU test runners
 - [x] Get costs for GitHub hosted GPU runners
 - [x] Move meeting time to 11:00
-- [ ] Email slides from Andreas Herten workshop attendees ([@chrisrichardson](https://github.com/chrisrichardson))
+- [x] Email slides from Andreas Herten workshop attendees ([@chrisrichardson](https://github.com/chrisrichardson))
+
+# Tuesday 17 June
+Lead: Mark Wilkinson
+
+## Meeting topics
+- Exemplar "benchmark-dolfinx" repository discussion
+- GitHub actions runners at Durham
+- Mattermost set up!
+
+## Notes
+
+## Actions
+- [ ] Mark W to confirm with Alastair about GPU runners at Durham
+- [ ] Andy Turner to create a template repo to discuss layout of benchmarks: all to comment
+- [ ] Andy to plan for synthetics 
