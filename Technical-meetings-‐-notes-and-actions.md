@@ -1,5 +1,5 @@
 # Tuesday 17 June 2025
-Lead:
+Lead: Mark Wilkinson
 
 ## Meeting topics
 
