@@ -1,7 +1,13 @@
 # Tuesday 1 July 2025
-Lead:
+Lead: [@garth-wells](https://github.com/garth-wells)
 
 ## Meeting topics
+
+- Mattermost
+- Review of synthetic benchmarks
+- Enable CI for benchmarks
+- Ensure that copyright and license statements are added to **all** files
+- Spack updates
 
 ## Notes
 
