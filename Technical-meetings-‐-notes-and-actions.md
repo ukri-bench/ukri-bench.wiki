@@ -8,6 +8,7 @@ Lead: [@garth-wells](https://github.com/garth-wells)
 - Enable CI for benchmarks
 - Ensure that copyright and license statements are added to **all** files
 - Spack updates
+- Future topic: review proposed benchmark lists
 
 ## Notes
 
