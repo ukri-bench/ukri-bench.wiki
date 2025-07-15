@@ -6,6 +6,7 @@ Lead: [@garth-wells](https://github.com/garth-wells)
 - IO benchmarks update
 - Review of synthetic benchmarks (update)
 - Review DOLFINx benchmark README
+- NEMO and Quantum Espresso updates and tasks
 - Small group meetings on specific benchmarks
 - Defining benchmarks for scoring
 
