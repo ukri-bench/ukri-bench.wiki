@@ -1,3 +1,38 @@
+# Tuesday 15 July 2025
+Lead: [@garth-wells](https://github.com/garth-wells)
+
+## Meeting topics
+
+- IO benchmarks update
+- Review of synthetic benchmarks (update)
+- Review DOLFINx benchmark README
+- Small group meetings on specific benchmarks
+- Defining benchmarks for scoring
+
+## Notes
+
+## Actions
+- Review proposed benchmark list (GNW)
+- GPU CI for benchmarks
+
+
+# Tuesday 1 July 2025
+Lead: [@garth-wells](https://github.com/garth-wells)
+
+## Meeting topics
+
+- Mattermost
+- Review of synthetic benchmarks
+- Enable CI for benchmarks
+- Ensure that copyright and license statements are added to **all** files
+- Spack updates
+- Future topic: review proposed benchmark lists
+
+## Notes
+
+## Actions
+- Follow up on IO benchmarks
+
 # Tuesday 1 July 2025
 Lead: [@garth-wells](https://github.com/garth-wells)
 
