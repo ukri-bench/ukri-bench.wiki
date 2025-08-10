@@ -1,31 +1,51 @@
 # Working groups
 
-- Agent-based modelling
-Gary Polhill, Andy Turner, [Derek Groen,] Garth Wells
+## Applications
 
-- AI/ML benchmarks
-Jeyan Thiyagalingam, Jane Winters, Andy Turner, Tom Deakin, Tuomas Koskela
+1. **Agent-based modelling**
 
-- DOLFINx
-Chris Richardson, Garth Wells
+   Gary Polhill, Andy Turner Garth Wells [, Derek Groen]
 
-- GRID
-Mark Wilkinson, Andy Turner, Garth Wells
+1. **AI/ML benchmarks**
 
-- GROMACS benchmark
-Sarah Harris, James Gebbie, Rob Welch, Chris Richardson 
+   Tom Deakin, Tuomas Koskela, Jeyan Thiyagalingam, Andy Turner, Jane Winters 
 
-- HemeLB
-Andrea Townsend-Nicholson, Tuomas Koskela, Garth Wells
+1. **DOLFINx**
+
+   Chris Richardson, Garth Wells
+
+1. **GRID**
+
+   Andy Turner, Garth Wells, Mark Wilkinson 
+
+1. **GROMACS** benchmark
+
+   Sarah Harris, James Gebbie, Chris Richardson, Rob Welch, 
+
+1. **HemeLB**
+
+   Tuomas Koskela, Andrea Townsend-Nicholson, Garth Wells
  
-- NEMO
-Andrew Coward, Tom Deakin, Aditya Sadawarte, Garth Wells
+1. **NEMO**
 
-- QuantumESPRESSO
-Peter Byrne, Phil Hasnip, Garth Wells
+   Andrew Coward, Tom Deakin, Aditya Sadawarte, Garth Wells
 
-- Synthetic benchmarks
-Andy Turner, Tom Deakin, Tuomas Koskela, Garth Wells
+1. **QuantumESPRESSO**
 
-- Runner framework
-Tom Deakin, Tuomas Koskela, Andy Turner,  Garth Wells
+   Peter Byrne, Phil Hasnip, Garth Wells
+
+## Synthetic benchmarks
+
+1. **Synthetic benchmarks**
+
+   Tom Deakin, Tuomas Koskela, Andy Turner, Garth Wells, Mark Wilkinson
+
+## Frameworks and scoring
+
+1. **Runner framework**
+
+   Tom Deakin, Tuomas Koskela, Andy Turner, Garth Wells
+
+1. **Scoring**
+
+   Tom Deakin, Luke Davis, Phil Hasnip, Tuomas Koskela, Chris Richardson, Andy Turner,  Garth Wells, Mark Wilkinson
