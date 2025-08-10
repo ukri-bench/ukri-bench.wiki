@@ -1,7 +1,7 @@
 # Meeting notes
 
-[Benchmark working groups](Benchmark-meetings)
-[Technical meeting notes](Technical-meetings-%E2%80%90-notes-and-actions)
+- [Benchmark working groups](Benchmark-meetings)
+- [Technical meeting notes](Technical-meetings-%E2%80%90-notes-and-actions)
 
 # Presentation material
 
