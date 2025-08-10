@@ -4,7 +4,7 @@
 
 1. **Agent-based modelling**
 
-   Gary Polhill, Andy Turner Garth Wells [, Derek Groen]
+   Gary Polhill, Andy Turner, Garth Wells [, Derek Groen]
 
 1. **AI/ML benchmarks**
 
@@ -18,9 +18,9 @@
 
    Andy Turner, Garth Wells, Mark Wilkinson 
 
-1. **GROMACS** benchmark
+1. **GROMACS**
 
-   Sarah Harris, James Gebbie, Chris Richardson, Rob Welch, 
+   Sarah Harris, James Gebbie, Chris Richardson, Rob Welch
 
 1. **HemeLB**
 
