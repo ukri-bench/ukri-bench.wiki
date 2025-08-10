@@ -1,6 +1,6 @@
 # Working groups
 
-## Applications
+## Application benchmarks
 
 1. **Agent-based modelling**
 
