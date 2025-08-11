@@ -4,7 +4,7 @@
 
 1. **Agent-based modelling**
 
-   Gary Polhill, Andy Turner, Garth Wells [, Derek Groen]
+   Derek Groen, Alison Heppenstall, Gary Polhill, Andy Turner, Garth Wells
 
 1. **AI/ML benchmarks**
 
