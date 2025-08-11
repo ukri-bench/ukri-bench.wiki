@@ -32,7 +32,7 @@
 
 1. **QuantumESPRESSO**
 
-   Peter Byrne, Phil Hasnip, Garth Wells
+   Peter Byrne, Phil Hasnip, Andy Turner, Garth Wells
 
 ## Synthetic benchmarks
 
@@ -48,4 +48,4 @@
 
 1. **Scoring**
 
-   Tom Deakin, Luke Davis, Phil Hasnip, Tuomas Koskela, Chris Richardson, Andy Turner,  Garth Wells, Mark Wilkinson
+   Tom Deakin, Luke Davis, Phil Hasnip, Tuomas Koskela, Chris Richardson, Andy Turner, Garth Wells, Mark Wilkinson
